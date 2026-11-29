@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt_BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+    <title>Calculadora</title>
+  </head>
+  <body>
+    <h2>Digite o numero e confirme para gerar auma tabuada</h2>
+    <form class="conteiner-form">
+      <div class="conteiner-multiplicador">
+        <div class="conteiner-inputs">
+          <div class="input">
+            <label for="number">Tabuada do:</label>
+            <input 
+            type="number" 
+            id="number" 
+            name="number"
+            placeholder="3"
+            value=""
+            >
+          </div>
+          <div class="input">
+            <label for="number">multiplicado até:</label>
+            <input 
+            type="number" 
+            id="multiplicador" 
+            name="multiplicador"
+            value=""
+            >
+          </div>
+        </div>
+        <input type="submit" value="Calcular" class="btn-calcular">
+      </div>
+    </form>
+
+    <div id="conteiner-tabela">
+      <h2>Tabua do número: <span></span></h2>
+      <div class="operador-multiplicador">
+        <p>Informe um número para calcular uma tabuada...</p>
+      </div>
+    </div>
+  </body>
+</html>
